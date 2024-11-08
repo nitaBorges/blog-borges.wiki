@@ -29,3 +29,15 @@ Ele possui várias funcionalidades prontas que são voltadas para melhorar a qua
 O Next.js já vem com várias funcionalidades que focam em melhorar a qualidade e performance das aplicações. E tudo isso sem precisar de configurações ou instalação de outras bibliotecas, facilitando o trabalho dos desenvolvedores. 
 
 Vamos conhecer algumas dessas funcionalidades. 
+
+## Páginas e roteamento 
+
+Uma funcionalidade básica em aplicações web é ter várias telas. No React, precisamos criar essa funcionalidade ou usar uma biblioteca como o React Router. 
+
+O Next.js já vem com uma solução pronta e bem simples: crie um arquivo chamado “contato.js” dentro da pasta “pages” e automaticamente você terá uma página “/contato”. 
+
+Além disso, também há como criar páginas de erro facilmente, como 404 e 500. Basta criar os arquivos “404.js” e “500.js” dentro da pasta “pages”. O Next.js vai exibi-las automaticamente quando for necessário. 
+
+Também é possível criar outras páginas de erro customizadas. 
+
+Caso você precise enviar o usuário para outra página quando ele acessar um determinado endereço, também há uma funcionalidade de redirecionamento. 
