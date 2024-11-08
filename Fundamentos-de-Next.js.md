@@ -30,7 +30,7 @@ O Next.js já vem com várias funcionalidades que focam em melhorar a qualidade 
 
 Vamos conhecer algumas dessas funcionalidades. 
 
-## Páginas e roteamento 
+### Páginas e roteamento 
 
 Uma funcionalidade básica em aplicações web é ter várias telas. No React, precisamos criar essa funcionalidade ou usar uma biblioteca como o React Router. 
 
