@@ -132,7 +132,7 @@ Se há algum componente na sua tela que só é exibido se o usuário clicar em u
 
 ***
 
-# Fundamentos de Next.js
+# Fundamentos do React
 
 # O que é React? 
 O React é uma biblioteca desenvolvida pelo time do Facebook com o intuito de se aplicar o conceito de componentização durante o desenvolvimento de uma aplicação web. Isso quer dizer que, com o auxílio do React e do JavaScript, você poderá desenvolver componentes reutilizáveis na interface de sua aplicação web. Isso certamente acelera e facilita o trabalho que o desenvolvedor normalmente teria ao desenvolver a interface da aplicação web. 
