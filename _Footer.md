@@ -129,3 +129,7 @@ O Next.js já vem preparado para lidar com ferramentas como ESLint e TypeScript.
 O Next.js também suporta importações dinâmicas, ou seja, importações que só vão carregar um determinado código quando ele realmente for necessário. Isso diminui a quantidade e tamanho de arquivos que os usuários precisam carregar, tornando a aplicação mais rápida. 
 
 Se há algum componente na sua tela que só é exibido se o usuário clicar em um botão, você pode mandar carregá-lo dinamicamente, pois pode ser que o usuário não clique. Enquanto carrega, é possível determinar um componente para ser exibido no lugar, como uma mensagem de “Carregando…”. 
+
+Fundamentos de Next.js
+
+
