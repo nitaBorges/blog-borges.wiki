@@ -52,3 +52,8 @@ Até que alguns frameworks começaram com a ideia de reaproveitamento de HTML. M
  
 
 Com o React, podemos facilmente criar nossos próprios elementos e chamá-los quando quisermos, como se eles fossem tags do HTML. Desde então, começamos a pensar no desenvolvimento web baseado em componentes, que já é um conceito bem conhecido no desenvolvimento Desktop. 
+
+Quem usa React? 
+Várias startups e gigantes do mundo todo usam React, pois sua versatilidade está revolucionando o modo como criamos nossas aplicações tanto web quanto mobile. 
+
+Isso mesmo! Com o React, também podemos desenvolver aplicações nativas para dispositivos móveis, como é o caso do Instagram. 
